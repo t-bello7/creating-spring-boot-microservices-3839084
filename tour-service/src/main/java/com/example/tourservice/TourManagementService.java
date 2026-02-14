@@ -17,6 +17,7 @@ public class TourManagementService {
         createTour("Kids L.A. Tour", 100, true);
         createTour("Islands of the Blue Dolphins Tour", 200, true);
         createTour("Endangered Specie Expedition", 250, true);
+        createTour("Zoo Tour", 100, true);
     } 
 
     public Tour createTour(String title, Integer price, Boolean isKidFriendly) {
